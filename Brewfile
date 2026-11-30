@@ -8,14 +8,18 @@ brew "grpcurl"
 brew "htop"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
+# Create, run, and share large language models (LLMs)
+brew "ollama"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
 # UNIX shell (command interpreter)
 brew "zsh"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Terminal-based AI coding assistant
+cask "claude-code"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
-# Write, edit, and chat about your code with AI
-cask "cursor"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
 # Web browser
@@ -28,9 +32,16 @@ cask "intellij-idea"
 cask "postman"
 # Open-source code editor
 cask "visual-studio-code"
+# Video communication and virtual meeting platform
+cask "zoom"
 vscode "amazonwebservices.aws-toolkit-vscode"
 vscode "coderabbit.coderabbit-vscode"
 vscode "golang.go"
+vscode "ms-python.debugpy"
+vscode "ms-python.python"
+vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"
+vscode "ollama.ollama"
 vscode "oracle.oracle-java"
 vscode "redhat.java"
 vscode "sonarsource.sonarlint-vscode"
