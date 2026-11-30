@@ -14,10 +14,6 @@ brew "ollama"
 brew "uv"
 # UNIX shell (command interpreter)
 brew "zsh"
-# Anthropic's official Claude AI desktop app
-cask "claude"
-# Terminal-based AI coding assistant
-cask "claude-code"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
 # App to build and share containerised applications and microservices
