@@ -1,3 +1,4 @@
+tap "quarkusio/tap"
 # Official Amazon AWS command-line interface
 brew "awscli"
 # GitHub command-line tool
@@ -14,16 +15,22 @@ brew "ollama"
 brew "uv"
 # UNIX shell (command interpreter)
 brew "zsh"
+# CLI for Quarkus
+brew "quarkusio/tap/quarkus", trusted: true
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
 # Web browser
 cask "google-chrome"
+# Native desktop AI assistant from Google
+cask "google-gemini"
 # Extensible coding agent for the terminal
 cask "grok-build"
 # Java IDE by JetBrains
 cask "intellij-idea"
+# Discover, download, and run local LLMs
+cask "lm-studio"
 # Collaboration platform for API development
 cask "postman"
 # Open-source code editor
