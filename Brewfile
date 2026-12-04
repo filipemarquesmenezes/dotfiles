@@ -1,3 +1,4 @@
+tap "docker/tap", trusted: true
 tap "quarkusio/tap"
 # Official Amazon AWS command-line interface
 brew "awscli"
@@ -33,6 +34,8 @@ cask "intellij-idea"
 cask "lm-studio"
 # Collaboration platform for API development
 cask "postman"
+# Build, run, and govern agents across the software development lifecycle
+cask "docker/tap/sbx", trusted: true
 # Open-source code editor
 cask "visual-studio-code"
 # Video communication and virtual meeting platform
