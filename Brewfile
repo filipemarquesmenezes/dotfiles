@@ -14,6 +14,8 @@ brew "mise"
 brew "ollama"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Executes a program periodically, showing output fullscreen
+brew "watch"
 # UNIX shell (command interpreter)
 brew "zsh"
 # CLI for Quarkus
@@ -24,8 +26,6 @@ cask "codex"
 cask "docker-desktop"
 # Web browser
 cask "google-chrome"
-# Native desktop AI assistant from Google
-cask "google-gemini"
 # Extensible coding agent for the terminal
 cask "grok-build"
 # Java IDE by JetBrains
