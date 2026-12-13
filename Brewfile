@@ -22,6 +22,8 @@ brew "zsh"
 brew "quarkusio/tap/quarkus", trusted: true
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
+# Voice and text chat software
+cask "discord"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
 # Web browser
@@ -42,11 +44,12 @@ cask "visual-studio-code"
 cask "zoom"
 vscode "amazonwebservices.aws-toolkit-vscode"
 vscode "coderabbit.coderabbit-vscode"
-vscode "jetbrains.intellij-server"
+vscode "ms-azuretools.vscode-containers"
 vscode "ms-python.debugpy"
 vscode "ms-python.python"
 vscode "ms-python.vscode-pylance"
 vscode "ms-python.vscode-python-envs"
+vscode "ms-vscode-remote.remote-containers"
 vscode "oracle.oracle-java"
 vscode "redhat.java"
 vscode "sonarsource.sonarlint-vscode"
